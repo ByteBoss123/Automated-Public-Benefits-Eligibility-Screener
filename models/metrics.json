@@ -1,0 +1,47 @@
+{
+  "SNAP": {
+    "roc_auc": 0.9253,
+    "avg_precision": 0.9053,
+    "f1": 0.7842,
+    "precision": 0.6963,
+    "recall": 0.8976,
+    "threshold": 0.34,
+    "support": 166
+  },
+  "Medicaid": {
+    "roc_auc": 0.9208,
+    "avg_precision": 0.9019,
+    "f1": 0.8039,
+    "precision": 0.7009,
+    "recall": 0.9425,
+    "threshold": 0.32,
+    "support": 174
+  },
+  "Section8_Housing": {
+    "roc_auc": 0.7207,
+    "avg_precision": 0.2543,
+    "f1": 0.2692,
+    "precision": 0.3889,
+    "recall": 0.2059,
+    "threshold": 0.18,
+    "support": 34
+  },
+  "TANF": {
+    "roc_auc": 0.8745,
+    "avg_precision": 0.4903,
+    "f1": 0.464,
+    "precision": 0.3766,
+    "recall": 0.6042,
+    "threshold": 0.22,
+    "support": 48
+  },
+  "LIHEAP": {
+    "roc_auc": 0.9204,
+    "avg_precision": 0.8699,
+    "f1": 0.7453,
+    "precision": 0.6897,
+    "recall": 0.8108,
+    "threshold": 0.48,
+    "support": 148
+  }
+}
